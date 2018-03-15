@@ -1,1 +1,1 @@
-Welcome to the AndroidQuick wiki!
+正在完善中，由此page是已经添加的文档，欢迎查阅。
