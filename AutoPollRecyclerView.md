@@ -1,4 +1,4 @@
-跑马灯样式的RecyclerView
+# 跑马灯样式的RecyclerView
 
 1. 布局文件
 ``` xml
