@@ -32,3 +32,19 @@
 | isPwd | 密码是否可见 |  |
 | autoSize | 自动处理宽高为正方形 | 微信样式有效 |
 | psdType | 显示样式 | weChat/bottomLine/block |
+
+4. 输入完成回调
+
+``` java
+mPassword.setOnPasswordListener(text -> {
+        if (mOnDialogClickListener != null) {
+            mOnDialogClickListener.success(text);
+        }
+    });
+```
+
+5. 获取已输入的内容
+
+``` java
+String string = mPassword.getPasswordString();
+```
