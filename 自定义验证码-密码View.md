@@ -5,7 +5,7 @@
 2. 布局代码
 
 ``` xml
-<com.sdwfqin.quicklib.view.PayPwdInputView
+<com.sdwfqin.widget.PayPwdInputView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="10dp"
