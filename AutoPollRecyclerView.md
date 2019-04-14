@@ -2,7 +2,7 @@
 
 1. 布局文件
 ``` xml
-<com.sdwfqin.quicklib.view.recyclerview.AutoPollRecyclerView
+<com.sdwfqin.widget.recyclerview.AutoPollRecyclerView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/recycler"
     android:layout_width="match_parent"
